@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     5:
+HEADER 0  - Pocket Score                      : -0.0171
+HEADER 1  - Drug Score                        : 0.0037
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 4.1611
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.7673
+HEADER 5  - Mean B-factor of pocket residues  : 0.1015
+HEADER 6  - Hydrophobicity Score              : 25.4000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 175.6027
+HEADER 10 - Pocket volume (convex hull)       : 0.6547
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 11.0000
+HEADER 13 - Number of apolar alpha sphere     :    12
+HEADER 14 - Proportion of apolar alpha sphere : 0.8000
+ATOM   1027   CB ASP A 132       6.175 -12.782  20.819  0.00  0.00           C 0
+ATOM   1025    C ASP A 132       7.751 -11.781  19.189  0.00  0.00           C 0
+ATOM   1026    O ASP A 132       8.872 -12.243  18.971  0.65  2.14           O 0
+ATOM   1032   CA LEU A 133       7.314 -11.523  16.812  0.00  0.00           C 0
+ATOM   1031    N LEU A 133       6.944 -11.363  18.217  0.00  0.00           N 0
+ATOM   1037  CD1 LEU A 133       6.607 -13.012  14.193  0.00  0.00           C 0
+ATOM   1060   OG SER A 136      10.150 -13.613  15.530  0.75  2.14           O 0
+ATOM   1059   CB SER A 136      10.878 -14.188  16.601  0.00  0.00           C 0
+ATOM   1035   CB LEU A 133       6.132 -11.208  15.888  0.00  0.00           C 0
+ATOM   1003    O GLN A 129       3.971 -10.839  19.046  0.73  1.07           O 0
+ATOM    711  CE2 PHE A  90       1.325 -11.456  15.386  0.00  0.00           C 0
+ATOM   1005   CG GLN A 129       0.963 -12.337  18.928  0.00  0.00           C 0
+ATOM   1008  NE2 GLN A 129      -0.242 -13.723  17.365  0.00  0.00           N 0
+TER
+END
